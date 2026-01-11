@@ -396,10 +396,13 @@ body {
 
 /* About Section */
 .about-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    text-align: center;
+    gap: 30px;
+    max-width: 800px; /* Optional: limit width for better readability if text is long, but 100% is fine too. Let's stick to simple centering first. */
+    margin: 0 auto;
 }
 
 .about-text h2 {
