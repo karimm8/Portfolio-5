@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABD ElKARIM MAAROUF | Technicien Spécialisé</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Karim Dev d'un développeur passionné par le design et l'innovation.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+
+    <nav class="navbar">
+        <div class="logo">Karim Dev.</div>
+        <div class="nav-links">
+            <a href="#home" class="active">Accueil</a>
+            <a href="#work">Projets</a>
+            <a href="#about">À propos</a>
+            <a href="#skills">Compétences</a>
+            <a href="#resume">Parcours</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="tagline">Bienvenue sur mon Portfolio</span>
+            <h1 class="fade-in">Je suis <span class="text-gradient">ABD ElKARIM MAAROUF</span></h1>
+            <p class="fade-in delay-1">Technicien spécialisé en développement informatique. Passionné de programmation, motivé à acquérir un vaste bagage dans le domaine et désireux de devenir un expert.</p>
+            <div class="cta-group fade-in delay-2">
+                <a href="#work" class="btn btn-primary">Voir mes projets</a>
+                <a href="#contact" class="btn btn-secondary">Me contacter</a>
+            </div>
+        </div>
+        <div class="hero-visual fade-in delay-2">
+            <div class="abstract-shape shape-1"></div>
+            <div class="abstract-shape shape-2"></div>
+            <div class="code-card">
+                <div class="card-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="card-body">
+                    <div class="profile-container">
+                        <img src="karim.jpeg" alt="ABD ElKARIM MAAROUF" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="work" class="section">
+        <div class="section-header">
+            <h2>Mes Projets</h2>
+            <p>Une sélection de mes travaux récents.</p>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1: Kapsa -->
+            <article class="project-card fade-up">
+                <div class="project-image" style="background: linear-gradient(45deg, #FF6B6B, #556270);">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Application Kapsa</h3>
+                    <p>Application web de location immobilier. Une solution complète pour la gestion et la recherche de biens immobiliers.</p>
+                    <div class="tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Responsive</span>
+                        <span>ReactJS</span>
+                    </div>
+                    <a href="https://kapsa.vercel.app/" target="_blank" class="project-link">Voir le projet <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Project 2: Quiz App -->
+            <article class="project-card fade-up delay-1">
+                <div class="project-image" style="background: linear-gradient(45deg, #6366f1, #a855f7);">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Quiz App</h3>
+                    <p>Application de challenge interactive de Questions & Réponses.</p>
+                    <div class="tags">
+                        <span>JavaScript</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                    <a href="https://quiz-app-3g48.vercel.app/" target="_blank" class="project-link">Voir le projet <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Project 3: Weather App -->
+            <article class="project-card fade-up delay-2">
+                <div class="project-image" style="background: linear-gradient(45deg, #0ea5e9, #38bdf8);">
+                    <i class="fas fa-cloud-sun"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Weather App</h3>
+                    <p>Application météo en temps réel utilisant une API externe.</p>
+                    <div class="tags">
+                        <span>JavaScript</span>
+                        <span>API REST</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                    <a href="https://weather-app-eight-navy-62.vercel.app/" target="_blank" class="project-link">Voir le projet <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="about" class="section bg-dim">
+        <div class="about-container">
+            <div class="about-text fade-right" style="width: 100%;">
+                <h2>À propos de moi</h2>
+                <p>Technicien spécialisé en développement informatique, je suis passionné de programmation et motivé à acquérir un vaste bagage dans le domaine.</p>
+                <p>Toujours à la recherche de nouvelles opportunités pour développer mes compétences et rester à jour avec les avancées technologiques. Désireux de devenir un expert en programmation et prêt à investir temps et effort pour atteindre cet objectif.</p>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div id="skills" class="skills-section fade-up">
+            <div class="section-header">
+                <h3>Mes Compétences</h3>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="icon"><i class="fas fa-code"></i></div>
+                    <h4>Frontend</h4>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JS & ReactJS</li>
+                        <li>Bootstrap</li>
+                        <li>Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="icon"><i class="fas fa-server"></i></div>
+                    <h4>Backend & Data</h4>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>C# & Python</li>
+                        <li>SQLServer & MySQL</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="icon"><i class="fas fa-laptop"></i></div>
+                    <h4>Autre</h4>
+                    <ul>
+                        <li>WordPress</li>
+                        <li>Git & GitHub</li>
+                        <li>Bureautique (Office)</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <div class="icon"><i class="fas fa-language"></i></div>
+                    <h4>Langues</h4>
+                    <ul>
+                        <li>Arabe (Courant)</li>
+                        <li>Français (Bon niveau)</li>
+                        <li>Anglais (Moyen)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resume Section -->
+        <div id="resume" class="resume-section">
+            <div class="resume-column fade-right">
+                <h3><i class="fas fa-briefcase"></i> Expérience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">Sep 2025 - Présent</span>
+                        <h4>Enseignement de l’informatique</h4>
+                        <span class="place">École privée</span>
+                        <p>Enseignement de l’informatique aux niveaux primaire et préparatoire.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">Fév 2025 - Mai 2025</span>
+                        <h4>Stage (École privée)</h4>
+                        <span class="place">École privée</span>
+                        <p>Stage de douze semaines enrichissantes.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">Jan 2024 - Mar 2024</span>
+                        <h4>Stage (WordPress)</h4>
+                        <span class="place">Twice Box</span>
+                        <p>Formation en développement Web de haute qualité sur WordPress.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2016 - 2023</span>
+                        <h4>Conducteur de machine</h4>
+                        <span class="place">Société Multisac, Bouznika</span>
+                        <p>Expérience précieuse dans le domaine de la production industrielle.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2015 - 2016</span>
+                        <h4>Stage au sein du centre immatriculation</h4>
+                        <span class="place">Centre immatriculation</span>
+                        <p>Expérience dans le domaine de l'administration et de la gestion des dossiers.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-column fade-left">
+                <h3><i class="fas fa-graduation-cap"></i> Formation</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">2023</span>
+                        <h4>Développeur web junior</h4>
+                        <span class="place">3W academy</span>
+                        <p>Formation accélérée de développeur web junior axée sur la pratique.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2015</span>
+                        <h4>Technicien spécialisé en développement informatique</h4>
+                        <span class="place">ISTA de Bouznika</span>
+                        <p>Diplôme de Technicien spécialisé.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2013</span>
+                        <h4>1ère année Sciences Économiques</h4>
+                        <span class="place">Faculté des sciences à Mohammedia</span>
+                        <p>Études universitaires en économie.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2012</span>
+                        <h4>Baccalauréat Sciences Physique</h4>
+                        <span class="place">Lycée Hassan II Benseliman</span>
+                        <p>Baccalauréat option sciences physique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-header">
+            <h2>Contactez-moi</h2>
+            <p>Un projet en tête ? Parlons-en.</p>
+        </div>
+        <div class="contact-card fade-up">
+            <form class="contact-form" action="https://formspree.io/f/xzddpwbd"
+  method="POST">
+                <div class="input-group">
+                    <input type="text" name="name" placeholder="Votre Nom" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" name="email" placeholder="Votre Email" required>
+                </div>
+                <div class="input-group">
+                    <textarea name="message" placeholder="Votre Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Envoyer le message</button>
+            </form>
+            <div class="contact-info">
+                <h3>Info</h3>
+                <p><i class="fas fa-envelope"></i> maaroufabdelkarim7@gmail.com</p>
+                <p><i class="fas fa-phone"></i> 0676703436</p>
+                <p><i class="fas fa-map-marker-alt"></i> 71/72 beau rivage bouznika</p>
+                <div class="social-links">
+                    <!-- Added placeholders, user can update links later or I can remove if not needed -->
+                    <a href="https://github.com/karimm8" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/abdelkarim-maarouf-99117b278/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://codepen.io/eghk" target="_blank"><i class="fab fa-codepen"></i></a>
+                    <a href="https://www.facebook.com/karim.corder.2025" target="_blank"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Karim Dev. Fait avec passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
